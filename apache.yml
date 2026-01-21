@@ -1,0 +1,7 @@
+- hosts: azure_vm
+  become: yes
+  tasks:
+    - name: Install apache
+      apt:
+        name: apache2
+        state: present

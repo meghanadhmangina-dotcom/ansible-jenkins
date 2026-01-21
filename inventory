@@ -1,0 +1,2 @@
+[azure_vm]
+172.179.233.54 ansible_user=megadmin
